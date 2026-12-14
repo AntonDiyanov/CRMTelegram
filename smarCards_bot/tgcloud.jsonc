@@ -1,0 +1,13 @@
+{
+  // Mini App front-end: `pnpm --dir vite-project generate` writes here.
+  "static": {
+    "source": "vite-project/.output/public",
+    "spa": true,
+    "immutable": ["/_nuxt/*"],
+  },
+  // Run a task (tgcloud/tasks/<name>.js) on a schedule: cron, 5 fields, UTC.
+  "schedules": {
+    "sweep-reminders": { "task": "sweepReminders", "cron": "* * * * *" },
+  },
+  "$schema": "./node_modules/@tgcloud/cli/schema/tgcloud.json",
+}
